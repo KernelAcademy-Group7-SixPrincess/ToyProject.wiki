@@ -63,4 +63,9 @@
 - Notion
 - Figma
 
+### ERD
+![yeogi_Benchmarking](https://github.com/user-attachments/assets/53f1a467-850f-4a32-a8ab-272a4bbe4cc8)
+
+
+
 
