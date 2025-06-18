@@ -19,7 +19,7 @@
 | 장희성 | 팀원 |  |
 | 김보민 | 팀원 |  |
 | 김태현 | 팀원 |  |
-| 조율기 | 팀원 |  |
+| 조율기 | 팀원 | [yourkey94](https://github.com/yourkey94) |
 | 신승민 | 팀원 | [SeungminShin97](https://github.com/SeungminShin97) |
 
 
